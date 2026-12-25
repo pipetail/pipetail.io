@@ -25,10 +25,10 @@ We follow a three-phase approach:
 
 ## Case Studies
 
-- **Momence** (2023–2025): Migrated from DigitalOcean to AWS with zero downtime. Built a fully containerized GitOps platform with EKS, Aurora PostgreSQL, ArgoCD, real-time data pipeline (Debezium + Kafka + Snowflake), and cost visibility tooling. Momence grew from Y Combinator startup to $15M+ ARR.
+- **Momence** (2023–2025): Migrated from DigitalOcean to AWS with zero downtime. Built a fully containerized GitOps platform with EKS, Aurora PostgreSQL, ArgoCD, real-time data pipeline (Debezium + Kafka + Snowflake), and cost visibility tooling. Momence grew from Y Combinator startup to $15M+ in annual revenue.
 - **Contember** (2023): Multi-region EKS platform with ArgoCD, Aurora PostgreSQL, and per-tenant AWS accounts. 40% lower infra costs, 3x business revenue, 2x engineering productivity.
 - **Keboola** (2022): Migration from ECS to EKS for multi-cloud support. 40% lower compute costs, deployment time from 14 days to 3 hours, 100% Infrastructure as Code.
-- **ShipMonk** (2022): EKS platform on AWS with multi-region architecture. 24/7 oncall support, 2x business revenue, 2x engineering productivity, 15% lower infra costs.
+- **ShipMonk** (2022): EKS platform on AWS with multi-region architecture. 24/7 oncall support. The business was forecast to double. The case study reports 2x business revenue, 2x engineering productivity and 15% lower infra costs. It gives no measurement period for revenue.
 
 ## Products
 
